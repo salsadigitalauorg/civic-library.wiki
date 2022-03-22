@@ -1,4 +1,4 @@
-Components from used in [Civic Theme](https://github.com/salsadigitalauorg/civic-theme) repository.
+Civic Library used in [Civic Theme](https://github.com/salsadigitalauorg/civic-theme) repository.
 
 Development of this theme takes place in the [Civic Demo Site repository](https://github.com/salsadigitalauorg/civic).
 
